@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b0d">
+  <meta name="description" content="Melvvion — personal space. Socials, music and contacts.">
+  <title>Melvvion — personal space</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <main class="page">
+    <header class="topbar">
+      <a class="wordmark" href="#home">M<span>.</span></a>
+      <span class="top-note">PERSONAL SPACE · 2026</span>
+      <a class="top-link" href="#contacts">CONTACT <span>↗</span></a>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="eyebrow"><span class="status-dot"></span> WELCOME TO MY SPACE</div>
+      <h1>Привет<span class="comma">,</span><br><span class="chrome">я Melvvion.</span></h1>
+      <p class="intro">Немного обо мне, любимая музыка<br class="desktop-only"> и места, где меня можно найти.</p>
+      <a class="scroll-cue" href="#music"><span class="scroll-line"></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="content-grid" id="music">
+      <article class="glass music-card">
+        <div class="section-heading">
+          <div>
+            <span class="kicker">NOW PLAYING</span>
+            <h2>Моя музыка</h2>
+          </div>
+          <span class="equalizer" aria-label="music"><i></i><i></i><i></i><i></i></span>
+        </div>
+        <p class="card-copy">Трек, который сейчас хочется включить.</p>
+        <!-- ЗАМЕНИ TRACK_ID на ID песни из ссылки Spotify. Пример: open.spotify.com/track/ TRACK_ID -->
+        <div class="spotify-frame">
+          <iframe
+            title="Spotify music player"
+            src="https://open.spotify.com/embed/track/1JHJWwjCJa9jZvAA235QVt?utm_source=generator&theme=0"
+            width="100%" height="152" frameborder="0"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy">
+          </iframe>
+        </div>
+        <p class="spotify-hint">Плеер Spotify · нажми Play, чтобы послушать</p>
+      </article>
+
+      <article class="glass socials-card">
+        <span class="kicker">FIND ME ONLINE</span>
+        <h2>Мои соцсети</h2>
+        <p class="card-copy">Заглядывай, подписывайся и пиши.</p>
+        <nav class="social-list" aria-label="Социальные сети">
+          <a class="social-link" href="https://www.instagram.com/erfian.aa?fqnt=cjlkNzdqeXBhdW51" target="_blank" rel="noopener noreferrer">
+            <span class="social-icon">ig</span><span><b>Instagram</b><small>@erfian.aa</small></span><span class="arrow">↗</span>
+          </a>
+          <a class="social-link" href="https://t.me/meellviin" target="_blank" rel="noopener noreferrer">
+            <span class="social-icon">tg</span><span><b>Telegram</b><small>@meellviin</small></span><span class="arrow">↗</span>
+          </a>
+          <a class="social-link" href="https://www.tiktok.com/@melvvion" target="_blank" rel="noopener noreferrer">
+            <span class="social-icon">♪</span><span><b>TikTok</b><small>@melvvion</small></span><span class="arrow">↗</span>
+          </a>
+          <a class="social-link" href="mailto:melvvion@gmail.com">
+            <span class="social-icon">@</span><span><b>Email</b><small>melvvion@gmail.com</small></span><span class="arrow">↗</span>
+          </a>
+        </nav>
+      </article>
+    </section>
+
+    <footer class="footer" id="contacts">
+      <span>MADE WITH CARE</span>
+      <a href="#home">BACK TO TOP ↑</a>
+      <span>© 2026 MELVVION</span>
+    </footer>
+  </main>
+</body>
+</html>
